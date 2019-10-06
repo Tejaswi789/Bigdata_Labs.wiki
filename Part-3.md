@@ -52,30 +52,39 @@
 
 ##  * Query 1:
 ### Super heroes Whose publishers are DC.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/4.JPG)
 
 ## * Query 2:
 ### Superheroes who are female and whose publishers are Marvel.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/5.JPG)
 
 ## * Query 3:
 ### Super heroes whose hair color is brown and height is in between 165 to 180.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/6.JPG)
 
 ## * Query 4:
 ### search for records consisting of word spider. Display name and publisher.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/7.JPG)
 
 ## * Query 5:
 ### Super heroes whose hair color is black or brown and whose publisher is Marvel.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/8.JPG)
 
 ## * Query 6:
 ### Super hero whose eye color is yellow or blue and whose weight is from 250 to 450.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/9.JPG)
 
 ## * Query 7:
 ### Details of super hero whose race is both Mutant and clone and whose alignment is good.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/10.JPG)
 
 ## * Query 8:
 ### Details of super heroes whose weight is above 500 and height must be above 500 and Race must be both human and radiation.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/11.JPG)
 
 ## * Query 9:
 ### Super heroes whose alignment is not good and whose race is not human.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/12.JPG)
 
 ## * Query 10:
-### Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.
+### Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/13.JPG)
