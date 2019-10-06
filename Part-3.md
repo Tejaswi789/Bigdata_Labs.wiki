@@ -87,4 +87,5 @@
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/12.JPG)
 
 ## * Query 10:
-### Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/13.JPG)
+### Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/13.JPG)
