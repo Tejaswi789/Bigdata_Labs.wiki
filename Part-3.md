@@ -47,5 +47,34 @@
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/1.JPG)
 ### We will then modify the schema according to the data we are having. After that we are going to load our data into the Solr collection that we have created.
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/2.JPG)
-### We are checking if all the data has benn loaded or not.
+### We are checking if all the data has been loaded or not.
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/3.JPG)
+
+##  * Query 1:
+### Super heroes Whose publishers are DC.
+
+## * Query 2:
+### Superheroes who are female and whose publishers are Marvel.
+
+## * Query 3:
+### Super heroes whose hair color is brown and height is in between 165 to 180.
+
+## * Query 4:
+### search for records consisting of word spider. Display name and publisher.
+
+## * Query 5:
+### Super heroes whose hair color is black or brown and whose publisher is Marvel.
+
+## * Query 6:
+### Super hero whose eye color is yellow or blue and whose weight is from 250 to 450.
+
+## * Query 7:
+### Details of super hero whose race is both Mutant and clone and whose alignment is good.
+
+## * Query 8:
+### Details of super heroes whose weight is above 500 and height must be above 500 and Race must be both human and radiation.
+
+## * Query 9:
+### Super heroes whose alignment is not good and whose race is not human.
+
+## * Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.
