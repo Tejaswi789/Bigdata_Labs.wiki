@@ -35,7 +35,7 @@
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s8.JPG)
 
 ## * Query 8:
-### The name and race of superheroes whose height is grater than 100.
+### The name and race of superheroes whose weight is grater than 100.
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s9.JPG)
 
 ## * Query 9:
@@ -93,7 +93,7 @@
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/11.JPG)
 
 ## * Query 9:
-### Super heroes whose alignment is not good and whose race is not human.
+### Super heroes whose alignment is bad and whose race is not human.
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Solr/12.JPG)
 
 ## * Query 10:
