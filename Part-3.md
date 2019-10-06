@@ -77,4 +77,5 @@
 ## * Query 9:
 ### Super heroes whose alignment is not good and whose race is not human.
 
-## * Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.
+## * Query 10:
+### Super heroes whose name do not start with A and have any kind of hair and their eye color must be black or brown.
