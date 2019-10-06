@@ -8,33 +8,43 @@
 
 ## * Query 1:
 ### We are listing out the number of super heroes whose skin color is white.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s2.JPG)
 
 ## * Query 2:
 ### We are writing a query to find out the how many super heroes have different set of eye colors.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s3.JPG)
 
 ## * Query 3:
 ### We are finding how many superheroes fall out on to the different alignment and sort them by descending order.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s4.JPG)
 
 ## * Query 4:
 ### We are giving out the superheroes count whose skin-color is black.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s5.JPG)
 
 ## * Query 5:
 ### We are classifying the count of superheroes whose height is less than 0 and their publisher must be marvel as Tiny Super heroes.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s6.JPG)
 
 ## * Query 6:
 ### We are displaying the name and race of superheroes whose hair color is blond.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s7.JPG)
 
 ## * Query 7:
 ### We are finding out how many superheroes each publisher has published and order them by descending order.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s8.JPG)
 
 ## * Query 8:
 ### The name and race of superheroes whose height is grater than 100.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s9.JPG)
 
 ## * Query 9:
 ### The name and maximum weight of super heroes.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s10.JPG)
 
 ## * Query 10:
 ### The details of the superheroes whose name starts with Spider.
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/Part3/Hive/s11.JPG)
 
 
 # Part 3 Solr
