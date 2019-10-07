@@ -1,8 +1,44 @@
+
+# LAB ASSIGNMENT-1
+
+
+## Team details
+
+## Team id -10
+
+## Sumanth Sanakkayala-22
+
+## Nikhil Shravan Krishna Sanka-23
+ 
+## Tejaswi Ayyadapu-2
+
+
+This lab assignment deals with understanding the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends concept.Making queries to analyse the data using solr and Hive concepts
+
+
+# PART-1
+
+### Objective:
+Implement MapReduce algorithm for finding Facebook common friends  problem and run the MapReduce job on Apache Hadoop
+
+### Approach:
+First, take the input 
+ "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" 
+ map phase- finding the mutual friends of two people. Group them based on the key pair and finally reduce them to get the mutual friends list.
+
+### Mapper code:
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/1.JPG)
+
+### Reducer code
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/2.JPG)
 
+### Main class:
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/3.JPG)
+
+
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/4.JPG)
 
