@@ -63,16 +63,29 @@ Implementing Map Reduce algorithm to perform analysis on Youtube dataset.
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n4.JPG)
 
-## Output:
+## Output After Hadoop configuration:
+
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n1.JPG)
 
+## Output 
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n2.JPG)
+
+## 2. Find the top 10 rated videos on youtube.
+
+## Mapper class:
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n5.JPG)
 
+## Reducer class:
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n6.JPG)
 
+## Output After Hadoop Configuration
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n7.JPG)
+
+## Printing Top 10
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n8.JPG)
