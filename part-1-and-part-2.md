@@ -38,21 +38,36 @@ First, take the input
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/3.JPG)
 
+### Output after Hadoop configuration
 
-
-![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/4.JPG)
+[](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/4.JPG)
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/5.JPG)
 
+### Map reduce representation
+
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part1/Documentation/6.JPG)
+
+#  Part2:
+
+Implementing Map Reduce algorithm to perform analysis on Youtube dataset.
+
+## 1.Find out what are the top 5 categories with maximum number of videos uploaded.
+
+### Mapper class:
+
+
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n3.JPG)
+
+## Reducer class:
+
+![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n4.JPG)
+
+## Output:
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n1.JPG)
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n2.JPG)
-
-![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n3.JPG)
-
-![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n4.JPG)
 
 ![](https://github.com/Tejaswi789/Bigdata_Labs/blob/master/Lab1/part2/Documentation/n5.JPG)
 
