@@ -1,14 +1,11 @@
-Name :Nikhil Shravan Krishna
+TEAM ID : 10
 
-Class ID : 
+Team Members : 
+* Nikhil Shravan Krishna Sanka (23)
 
-Name : Tejaswi Ayyadapu
+* Tejaswi Ayyadapu (2)
 
-Class ID : 
-
-Name : Sumanth Sanakkayala
-
-Class ID : 
+* Sumanth Sanakkayala (22)
 
 # Part 1
 ## Aim : 
